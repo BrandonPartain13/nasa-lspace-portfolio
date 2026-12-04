@@ -19,6 +19,27 @@ This repository highlights mission design, systems engineering, and collaborativ
   * `proposals/AUWRA_Executive_Proposal_Sanitized.pdf` – Concise executive proposal overview
   * `quad-charts/LEO_Space_Debris_Quad_Chart.pdf` – LEO space debris autonomous detection quad chart
   * `org-charts/NPWEE_Team7_Org_Chart.pdf` – Team #7 proposal and project role matrix
+ 
+  * ## 3. Certificates & Technical Skill Badges (`credentials/`)
+* **Certificates of Completion:**
+  * `credentials/certificates/LSPACE_MCA_Spring2025_Certificate.pdf` – NASA L'SPACE Mission Concept Academy (Spring 2025)
+  * `credentials/certificates/LSPACE_NPWEE_Fall2025_Certificate.pdf` – NASA Proposal Writing and Evaluation Experience Academy (Fall 2025)
+* **Mission Concept Academy Skill Badges:**
+  * **Siemens NX CAD** (`credentials/badges/badge-siemens-nx-cad.jpg`)
+  * **Heat Transfer** (`credentials/badges/badge-heat-transfer.jpg`)
+  * **Risk Management** (`credentials/badges/badge-risk-management.jpg`)
+  * **Systems Engineering** (`credentials/badges/badge-systems-topics.jpg`)
+  * **Requirements Definition** (`credentials/badges/badge-requirements.jpg`)
+  * **Project Management** (`credentials/badges/badge-project-management.png`)
+
+<p align="left">
+  <img src="credentials/badges/badge-siemens-nx-cad.jpg" width="110" alt="Siemens NX CAD Badge" />
+  <img src="credentials/badges/badge-heat-transfer.jpg" width="110" alt="Heat Transfer Badge" />
+  <img src="credentials/badges/badge-risk-management.jpg" width="110" alt="Risk Management Badge" />
+  <img src="credentials/badges/badge-systems-topics.jpg" width="110" alt="Systems Badge" />
+  <img src="credentials/badges/badge-requirements.jpg" width="110" alt="Requirements Badge" />
+  <img src="credentials/badges/badge-project-management.png" width="110" alt="Project Management Badge" />
+</p>
 
 ## Privacy & Redaction Note
 Personal contact details (such as email addresses and phone numbers) and internal draft notes have been removed prior to publication.
