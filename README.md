@@ -1,2 +1,24 @@
-# nasa-lspace-portfolio
-NASA L'SPACE portfolio featuring Mission Concept Academy (MCA Team #16 S.T.A.R.V.E.R.S.E. Venus aerobot PDR, budget, and descope analysis) and NPWEE (Team #7 AUWRA autonomous ultrasonic welding proposal and quad charts).
+# NASA L'SPACE Portfolio: NPWEE & Mission Concept Academy (MCA)
+
+This repository highlights mission design, systems engineering, and collaborative proposal work completed through the **NASA L'SPACE** program across both the **Proposal Writing and Evaluation Experience (NPWEE)** and **Mission Concept Academy (MCA)**.
+
+## 1. Mission Concept Academy (MCA) — S.T.A.R.V.E.R.S.E. (Team #16)
+* **Mission Focus:** Preliminary Design Review (PDR) formulation for a Venus aerobot mission operating at 50–70 km altitude over Idunn Mons to study atmospheric chemistry, surface/subsurface geology, and habitability indicators.
+* **Role & Contributions:** Served as **Deputy Project Manager of Resources**, supporting resource allocation, mission requirements and verification planning, six-year budget and schedule alignment, and risk/descope analysis (including Venusian sulfuric acid balloon survivability trade-offs).
+* **Repository Files (`mca-starverse-pdr/`):**
+  * `pdr-report/STARVERSE_Team16_PDR.pdf` – Preliminary Design Review rough documentation
+  * `budget-and-schedule/STARVERSE_Summary_Budget.pdf` – Six-year personnel, travel, outreach, and direct cost summary
+  * `descope-plan/STARVERSE_Descope_Plan.pdf` – Balloon material degradation risk mitigation and descope analysis
+  * `org-charts/MCA_Team16_Role_Org_Chart.pdf` – Role-based MCA Team #16 organizational structure
+
+## 2. NPWEE — Autonomous Ultrasonic Welding Robot Arm (AUWRA) (Team #7)
+* **Project Focus:** 12-month, $10k concept proposal for an autonomous robotic arm with ultrasonic welding and damage detection for in-space thermoplastic repair on lunar, Martian, and orbital assets, alongside a secondary Low Earth Orbit (LEO) space debris detection concept.
+* **Role & Contributions:** Served as **Science Lead**, supporting scientific alignment, technical editing, citation coordination, and proposal documentation.
+* **Repository Files (`npwee-auwra-proposal/`):**
+  * `proposals/AUWRA_Team7_Proposal_Sanitized.pdf` – Full technical proposal and quad chart
+  * `proposals/AUWRA_Executive_Proposal_Sanitized.pdf` – Concise executive proposal overview
+  * `quad-charts/LEO_Space_Debris_Quad_Chart.pdf` – LEO space debris autonomous detection quad chart
+  * `org-charts/NPWEE_Team7_Org_Chart.pdf` – Team #7 proposal and project role matrix
+
+## Privacy & Redaction Note
+Personal contact details (such as email addresses and phone numbers) and internal draft notes have been removed prior to publication.
